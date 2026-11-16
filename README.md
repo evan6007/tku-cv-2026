@@ -1,0 +1,15 @@
+# 2026 深度學習電腦視覺｜課堂筆記本
+
+點按鈕就會在 Colab 開啟。開啟後：執行階段 → 變更執行階段類型 → 選 GPU，再由上往下執行；資料第一次執行時會自動下載。
+要保存自己的修改：檔案 → 在雲端硬碟中儲存複本。
+
+| 週次 | 主題 | 開啟 |
+|---|---|---|
+| 第 2 週 | CNN | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/evan6007/tku-cv-2026/blob/main/week02/Week02_SimpleCNN.ipynb) |
+| 第 4 週 | ResNet | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/evan6007/tku-cv-2026/blob/main/week04/Week04_ResNet.ipynb) |
+| 第 5 週 | YOLO 物件偵測 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/evan6007/tku-cv-2026/blob/main/week05/Week05_YOLO.ipynb) |
+| 第 6 週 | U-Net 語意分割 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/evan6007/tku-cv-2026/blob/main/week06/Week06_UNet.ipynb) |
+| 第 9 週 | 加分作業：關鍵點（找出兩隻眼睛） | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/evan6007/tku-cv-2026/blob/main/bonus-keypoints/Bonus_Keypoints.ipynb) |
+| 第 10 週 | 實例分割＋SAM（第 13 段可互動點選） | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/evan6007/tku-cv-2026/blob/main/week10/Week09_Instance_SAM.ipynb) |
+
+競賽、資料與作業說明：https://visionarena-tku-2026.evan6007.chatgpt.site
