@@ -11,5 +11,6 @@
 | 第 6 週 | U-Net 語意分割 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/evan6007/tku-cv-2026/blob/main/week06/Week06_UNet.ipynb) |
 | 第 9 週 | 加分作業：關鍵點（找出兩隻眼睛） | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/evan6007/tku-cv-2026/blob/main/bonus-keypoints/Bonus_Keypoints.ipynb) |
 | 第 10 週 | 實例分割＋SAM（第 13 段可互動點選） | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/evan6007/tku-cv-2026/blob/main/week10/Week09_Instance_SAM.ipynb) |
+| 第 11 週 | 深度估計（第 9 段可旋轉 3D 點雲） | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/evan6007/tku-cv-2026/blob/main/week11/Week11_Depth.ipynb) |
 
 競賽、資料與作業說明：https://visionarena-tku-2026.evan6007.chatgpt.site
