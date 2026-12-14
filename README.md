@@ -14,5 +14,6 @@
 | 第 11 週 | 深度估計（第 9 段可旋轉 3D 點雲） | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/evan6007/tku-cv-2026/blob/main/week11/Week11_Depth.ipynb) |
 | 第 12 週 | 多目標追蹤與 ReID（第 10 段追蹤影片） | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/evan6007/tku-cv-2026/blob/main/week12/Week12_ReID_MOT.ipynb) |
 | 第 13 週 | OCR 文字辨識（讀門牌號碼，CRNN＋CTC） | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/evan6007/tku-cv-2026/blob/main/week13/Week13_OCR_SVHN.ipynb) |
+| 第 14 週 | CLIP 圖文對比學習（零樣本分類；競賽：從頭練小 CLIP） | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/evan6007/tku-cv-2026/blob/main/week14/Week14_CLIP.ipynb) |
 
 競賽、資料與作業說明：https://visionarena-tku-2026.evan6007.chatgpt.site
